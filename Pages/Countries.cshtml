@@ -1,0 +1,43 @@
+﻿@page
+@model CountriesModel
+@{
+    ViewData["Title"] = "Країни";
+}
+
+<style>
+    .countries {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 12px;
+        margin-top: 12px;
+    }
+
+    .country-card {
+        border: 1px solid #ddd;
+        border-radius: 14px;
+        padding: 12px;
+        background: #fff;
+        box-shadow: 0 6px 14px rgba(0,0,0,.06);
+    }
+
+        .country-card h5 {
+            margin: 0 0 6px;
+        }
+
+    .country-meta {
+        color: #555;
+        font-size: 14px;
+    }
+</style>
+
+<h2>Завдання 5</h2>
+<div class="countries">
+    @foreach (var c in Model.Countries)
+    {
+        <div class="country-card">
+            <h5>@c.Name</h5>
+            <div class="country-meta">Столиця: <b>@c.Capital</b></div>
+            <div class="country-meta">Континент: @c.Continent</div>
+        </div>
+    }
+</div>

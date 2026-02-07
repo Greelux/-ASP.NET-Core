@@ -1,0 +1,13 @@
+﻿@page
+@model RestaurantModel
+@{
+    ViewData["Title"] = "Ресторан";
+}
+
+<h2>@Model.Name</h2>
+<p><b>Адреса:</b> @Model.Address</p>
+<p><b>Телефон:</b> @Model.Phone</p>
+<p><b>Графік:</b> @Model.Hours</p>
+
+<h4>Про нас</h4>
+<p>@Model.Description</p>
